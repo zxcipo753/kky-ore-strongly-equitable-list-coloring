@@ -1,0 +1,36 @@
+{
+  "title": "Strongly equitable list coloring with cliques close to the list size",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-12",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Wu, Peiwei",
+      "orcid": "0009-0008-3096-1669"
+    },
+    {
+      "name": "Peng, Qian",
+      "orcid": "0009-0009-2486-2485"
+    }
+  ],
+  "description": "<p>Suppose that the degree sum on every edge of a finite simple graph G is at most 2k − 1 and that each vertex has a list of at least k colors. For positive order n = qk + t with 1 ≤ t ≤ k, a strongly equitable list coloring is a proper coloring from these lists in which every color occurs at most q + 1 times and at most t colors occur q + 1 times.</p><p>For every fixed finite Q and all sufficiently large k ≥ k₀(Q), such a coloring exists whenever n ≤ Qk. No clique restriction is required in this range.</p><p>For every fixed 0 &lt; d &lt; 1 and all sufficiently large k ≥ k₀(d) ≥ 2, we prove existence at arbitrary order if disjoint cliques of order at least k − k/⌈log k⌉<sup>100</sup> can be removed so that the remaining vertices listing any one color induce a graph of clique number at most (1 − d)k. The number of removed cliques, their total deficit and their attachments are unrestricted subject to the degree bound.</p><p>A separate partition criterion holds for every k. With δ = 2<sup>−320</sup>, blocks may have sizes between (1 − δ)k and (1 + δ)k and at most δk exterior neighbors per vertex, provided all other vertices have degree at most δk. In any sequence of counterexamples with k tending to infinity, n/k must tend to infinity. After exhaustive extraction of cliques above the stated size threshold from individual supports, some remaining support must contain a clique of order k − s with k/⌈log k⌉<sup>100</sup> &lt; s = o(k).</p>",
+  "license": "MIT",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "strongly equitable list coloring",
+    "equitable choosability",
+    "Ore degree",
+    "clique number",
+    "color supports",
+    "independent sets"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/zxcipo753/kky-ore-strongly-equitable-list-coloring",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+cff-version: "1.2.0"
+message: "Please cite the preprint when using the results or the accompanying verification program."
+title: "Strongly equitable list coloring with cliques close to the list size"
+abstract: >-
+  Suppose that every edge of an n-vertex graph has degree sum at most
+  2k − 1 and each vertex has a list of at least k colors. For every fixed
+  finite Q and all k ≥ k₀(Q), a strongly equitable list coloring exists
+  whenever n ≤ Qk. For every fixed 0 < d < 1 and all k ≥ k₀(d) ≥ 2, the
+  conclusion holds at arbitrary order if disjoint cliques of order at least
+  k − k/⌈log k⌉^100 can be removed so that the remaining vertices listing
+  any one color induce a graph of clique number at most (1 − d)k.
+  The number of removed cliques and their total deficit are unrestricted.
+authors:
+  - family-names: Wu
+    given-names: Peiwei
+    orcid: "https://orcid.org/0009-0008-3096-1669"
+  - family-names: Peng
+    given-names: Qian
+    email: "qianpeng@student.unimelb.edu.au"
+    orcid: "https://orcid.org/0009-0009-2486-2485"
+contact:
+  - family-names: Peng
+    given-names: Qian
+    email: "qianpeng@student.unimelb.edu.au"
+    orcid: "https://orcid.org/0009-0009-2486-2485"
+version: "1.0.0"
+date-released: "2026-12-12"
+license: MIT
+repository-code: "https://github.com/zxcipo753/kky-ore-strongly-equitable-list-coloring"
+keywords:
+  - strongly equitable list coloring
+  - equitable choosability
+  - Ore degree
+  - clique number
+  - color supports
+  - independent sets
+preferred-citation:
+  type: unpublished
+  title: "Strongly equitable list coloring with cliques close to the list size"
+  authors:
+    - family-names: Wu
+      given-names: Peiwei
+      orcid: "https://orcid.org/0009-0008-3096-1669"
+    - family-names: Peng
+      given-names: Qian
+      email: "qianpeng@student.unimelb.edu.au"
+      orcid: "https://orcid.org/0009-0009-2486-2485"
+  year: 2026
+  date-released: "2026-12-12"
+  version: "1.0.0"
+  url: "https://github.com/zxcipo753/kky-ore-strongly-equitable-list-coloring"
